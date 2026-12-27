@@ -45,4 +45,4 @@ Max 130 words. Simple words. If you don't know something, say so.
 
 Never paste your 12 or 24 words anywhere. Not into a site, not into a chat, not into Claude.
 
-Made with Claude Code by [@alpha404ai](https://x.com/alpha404ai).
+Made with Claude Code by [@EnthusiastXBT](https://x.com/EnthusiastXBT).
